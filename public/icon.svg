@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" shape-rendering="crispEdges">
+  <!-- Background -->
+  <rect width="128" height="128" fill="#0d3b3e"/>
+  <rect x="8" y="8" width="112" height="112" fill="#c9ebd8"/>
+  <!-- Platform floor -->
+  <rect x="8" y="96" width="112" height="24" fill="#0d3b3e"/>
+  <rect x="8" y="96" width="112" height="4" fill="#186064"/>
+  <!-- Spikes -->
+  <polygon points="16,96 24,78 32,96" fill="#0d3b3e"/>
+  <polygon points="22,96 24,80 26,96" fill="#d93838"/>
+  <polygon points="96,96 104,78 112,96" fill="#0d3b3e"/>
+  <polygon points="102,96 104,80 106,96" fill="#d93838"/>
+  <!-- Devil horns on player -->
+  <rect x="44" y="24" width="8" height="8" fill="#d93838"/>
+  <rect x="48" y="32" width="8" height="8" fill="#d93838"/>
+  <rect x="76" y="24" width="8" height="8" fill="#d93838"/>
+  <rect x="72" y="32" width="8" height="8" fill="#d93838"/>
+  <!-- Black pixel player body -->
+  <rect x="44" y="40" width="40" height="44" fill="#0f1717"/>
+  <!-- Legs -->
+  <rect x="48" y="84" width="10" height="12" fill="#0f1717"/>
+  <rect x="70" y="84" width="10" height="12" fill="#0f1717"/>
+  <!-- Cheeky white eyes -->
+  <rect x="52" y="52" width="8" height="12" fill="#f3fbf6"/>
+  <rect x="68" y="52" width="8" height="12" fill="#f3fbf6"/>
+  <rect x="56" y="56" width="4" height="6" fill="#0f1717"/>
+  <rect x="72" y="56" width="4" height="6" fill="#0f1717"/>
+</svg>

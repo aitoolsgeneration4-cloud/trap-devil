@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Silkscreen", "JetBrains Mono", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-mint-bg: #c9ebd8;
+  --color-mint-grid: #b7dec8;
+  --color-teal-wall: #0d3b3e;
+  --color-teal-light: #16565a;
+  --color-teal-dark: #082729;
+  --color-danger: #d93838;
+  --color-amber-door: #e5a02c;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: var(--font-sans);
+    background-color: #082729;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pixel-panel {
+  box-shadow: 0 4px 0 0 #05191b, inset 0 2px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.pixel-btn {
+  box-shadow: 0 4px 0 0 #05191b;
+  transition: transform 80ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 80ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.pixel-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #05191b;
+}
+
+.pixel-btn-mint {
+  box-shadow: 0 4px 0 0 #0a2d2f;
+  transition: transform 80ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 80ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.pixel-btn-mint:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #0a2d2f;
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-pop {
+  animation: modalPop 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom thin scrollbar for level grid */
+.retro-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.retro-scroll::-webkit-scrollbar-track {
+  background: #082729;
+}
+.retro-scroll::-webkit-scrollbar-thumb {
+  background: #1b6569;
+  border: 2px solid #082729;
+}
